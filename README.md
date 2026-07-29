@@ -2,11 +2,8 @@
 
 <p align="center">
 
-![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-Data%20Analysis-217346?style=for-the-badge&logo=microsoft-excel)
-![Dashboard](https://img.shields.io/badge/Interactive-Dashboard-blue?style=for-the-badge)
-![Pivot Tables](https://img.shields.io/badge/Pivot%20Tables-Analysis-orange?style=for-the-badge)
-![Charts](https://img.shields.io/badge/Data-Visualization-yellow?style=for-the-badge)
-![Business Intelligence](https://img.shields.io/badge/Business-Intelligence-success?style=for-the-badge)
+![Dashboard Preview](https://github.com/NishantpShinde/cookie-sales-performance-dashboard-excel/blob/main/Images/Cookie_Sales_Dashboard_1.png)
+![Dashboard Preview](https://github.com/NishantpShinde/cookie-sales-performance-dashboard-excel/blob/main/Images/Cookie_Sales_Dashboard_2.png)
 
 </p>
 
@@ -105,6 +102,8 @@ The dataset contains transactional sales records for a cookie retail business. E
 The data was analyzed to understand business performance from multiple perspectives, including product profitability, customer behavior, regional sales performance, and financial health.
 
 The dashboard consolidates these transactional records into meaningful Key Performance Indicators (KPIs) and interactive visualizations that support business decision-making.
+
+Dataset is sourced from Kaggle.
 
 ---
 
