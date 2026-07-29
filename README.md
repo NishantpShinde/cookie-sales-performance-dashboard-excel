@@ -67,35 +67,6 @@ The primary objectives of this project are to:
 
 ---
 
-# ⭐ Dashboard Highlights
-
-The dashboard provides an interactive overview of the business using several key performance indicators.
-
-### Key KPIs
-
-- 💰 Total Revenue
-- 💸 Total Cost of Goods Sold (COGS)
-- 📈 Total Profit
-- 📊 Profit Margin (%)
-- 📦 Total Quantity Sold
-
-### Interactive Analysis
-
-The dashboard enables users to analyze business performance across multiple dimensions, including:
-
-- Cookie Brand Performance
-- Customer Profitability
-- Buyer Location Analysis
-- City-wise Revenue Analysis
-- Gender-wise Revenue Distribution
-- Age Group Analysis
-- Payment Method Preferences
-- Product Price Range Analysis
-
-Using Excel slicers and interactive Pivot Charts, users can instantly filter the dashboard to explore specific customer groups, products, or locations, making the report suitable for business decision-making and performance monitoring.
-
----
-
 # 💼 Business Value
 
 This dashboard demonstrates how Microsoft Excel can be used as a powerful Business Intelligence tool to transform raw sales transactions into actionable insights.
@@ -281,31 +252,6 @@ Each visualization is connected through slicers, allowing users to dynamically f
 
 ---
 
-# 📁 Project Structure
-
-```text
-Cookie-Sales-Performance-Dashboard/
-│
-├── 📂 Dataset/
-│   └── Cookie Sales Dataset.xlsx
-│
-├── 📂 Dashboard/
-│   └── Cookie Sales Dashboard.xlsx
-│
-├── 📂 Images/
-│   ├── dashboard_preview.png
-│   ├── revenue_by_brand.png
-│   ├── revenue_by_city.png
-│   ├── revenue_by_age_group.png
-│   ├── payment_method_analysis.png
-│   └── ...
-│
-├── 📄 README.md
-└── 📄 LICENSE
-```
-
----
-
 # 🔄 Complete Data Analysis Workflow
 
 # 📥 Step 1: Data Collection
@@ -459,167 +405,8 @@ Pivot Tables simplify large datasets by grouping and summarizing information, en
 
 ---
 
-# 📈 Step 6: Interactive Dashboard Development
-
-Using the Pivot Tables as the data source, an interactive Excel dashboard was designed to present key insights in a visually intuitive format.
-
-### Dashboard Components
-
-- KPI Cards
-- Pivot Charts
-- Bar Charts
-- Column Charts
-- Interactive Slicers
-- Dynamic Filters
-
-The dashboard enables users to interactively explore sales performance by selecting different categories, customers, locations, and demographics.
-
-### Purpose
-
-To provide stakeholders with a centralized, user-friendly reporting interface for monitoring business performance and exploring trends without manually analyzing raw data.
-
----
-
-# 🎛️ Step 7: Dashboard Interactivity
-
-Interactive slicers were incorporated to allow dynamic filtering of the dashboard.
-
-### Slicers Enable Users to Analyze
-
-- Individual Cookie Brands
-- Customer Segments
-- Cities
-- Buyer Locations
-- Age Groups
-- Gender
-- Payment Methods
-
-### Purpose
-
-Interactive filtering improves usability by allowing decision-makers to instantly explore different business scenarios without modifying the underlying data.
-
----
-
-# 📊 Step 8: Data Visualization
-
-The dashboard uses multiple charts to transform numerical data into clear, actionable business insights.
-
+# 📊 Step 6: Data Visualization
 ### Key Visualizations Include
-
-- Revenue by Cookie Brand
-- Revenue by Customer
-- Revenue by Buyer Location
-- Revenue by City
-- Revenue by Gender
-- Revenue by Age Group
-- Revenue by Payment Method
-- Revenue by Price Range
-
-### Purpose
-
-Visualizations simplify complex business information, making it easier to identify trends, compare performance, and communicate findings effectively.
-
----
-
-# 💡 Step 9: 📈 Key Insights
-
-## 💰 1. The company retains **₹43.50 as profit for every ₹100 of revenue**, indicating efficient pricing and effective cost management. 
-A profit margin above 40% provides sufficient flexibility for future investments, promotional campaigns, and business expansion while maintaining healthy profitability.
-
----
-
-## 🍪 2. Shortbread is the Highest Revenue-Generating Cookie Brand followed by **Fortune Cookie** and **Chocolate Chip**.
-
----
-
-## 👨 3. Male Customers Generate Higher Revenue
-The current customer base is skewed toward male buyers, suggesting that existing marketing efforts and product offerings resonate more strongly with this demographic. This also highlights an opportunity to increase sales by attracting more female customers.
-
----
-
-## 👥 4. Middle-Aged (30-44) Customers are the Primary Revenue Contributors
-This age segment represents the company's core customer base and is likely responsible for a significant share of repeat purchases. Understanding their buying behavior can help the company strengthen customer loyalty and improve marketing effectiveness.
-
----
-
-## 🌎 5. Revenue is Concentrated in a Few High-Performing Cities -  **San Antonio**, **San Jose**, **Philadelphia**, **Dallas**, **Los Angeles**
-These cities are the company's strongest-performing markets and demonstrate high customer demand. They represent ideal locations for future business expansion, targeted advertising, and inventory optimization.
-
----
-
-## 💳 6. Customers Use Multiple Payment Methods Equally
-Customers are comfortable using multiple payment options, indicating that the company's payment infrastructure effectively supports consumer preferences. This reduces dependency on any one payment provider and enhances the overall purchasing experience.
-
----
-
-## 🎯 Executive Summary
-
-The dashboard indicates that the business is financially healthy, supported by a strong **43.5% profit margin**, robust revenue generation, and diversified customer purchasing behavior. Sales are primarily driven by a small group of high-performing cookie brands, middle-aged customers, and a handful of major cities. Additionally, balanced payment method usage and demand across multiple price ranges demonstrate operational stability and a broad customer base.
-
-These findings provide a strong foundation for strategic decision-making focused on expanding market reach, strengthening customer engagement, and maximizing long-term profitability.
----
-
-# 🚀 Step 10: Business Recommendations
-
-Based on the insights obtained from the dashboard, the following strategic actions are recommended to improve business performance and support sustainable growth.
-
----
-
-### 🍪 Prioritize High-Performing Cookie Brands
-
-Increase production, inventory allocation, and promotional campaigns for **Shortbread**, **Fortune Cookie**, and **Chocolate Chip** products, as these brands generate the highest revenue and have demonstrated strong customer demand.
-
----
-
-### 🌆 Expand Business in High-Revenue Cities
-
-Increase marketing investments, distribution capacity, and product availability in **San Antonio, San Jose, Philadelphia, Dallas, and Houston** to maximize revenue from the company's strongest-performing markets while using their success as a model for expansion into similar cities.
-
----
-
-### 👩 Strengthen Marketing Towards Female Customers
-
-Develop targeted advertising campaigns, promotional offers, and product bundles specifically designed to increase engagement and purchases among female customers, helping create a more balanced customer base.
-
----
-
-### 👥 Improve Customer Retention for Core Age Groups
-
-Introduce loyalty programs, personalized discounts, and seasonal promotions for middle-aged customers, who represent the company's highest revenue-generating demographic, to encourage repeat purchases and increase customer lifetime value.
-
----
-
-### 💳 Continue Supporting Multiple Payment Options
-
-Maintain a diverse range of secure payment methods while introducing additional digital payment solutions and cashback partnerships to further improve customer convenience and reduce checkout friction.
-
----
-
-### 💰 Optimize Product Pricing Strategy
-
-Analyze sales performance across different price ranges to identify opportunities for premium pricing on high-demand products while offering value-based bundles and promotional pricing for slower-moving items.
-
----
-
-### 📍 Replicate Successful Regional Strategies
-
-Study the sales, inventory, and marketing practices used in top-performing cities and implement similar strategies in lower-performing regions to improve overall business performance.
-
----
-
-### 📊 Continuously Monitor Business KPIs
-
-Track Revenue, Profit, Profit Margin, Quantity Sold, Brand Performance, Customer Segments, and Regional Sales through regularly updated dashboards to enable proactive decision-making and quickly identify emerging business trends.
-
----
-
-### 🎯 Invest in Data-Driven Decision Making
-
-Leverage interactive dashboards and periodic sales analysis to guide inventory planning, marketing strategies, pricing decisions, and expansion initiatives, ensuring future business decisions are supported by measurable data rather than assumptions.
-
----
-
-# 📊 Dashboard Visualizations & Analysis
 
 # 1️⃣ Revenue by Cookie Brand
 
@@ -740,8 +527,129 @@ Gender-based analysis helps the company understand customer demographics and eva
 
 The dashboard shows that **male customers contribute a larger share of total revenue than female customers**, indicating stronger purchasing activity from this customer segment.
 
-### Business Significance
+---
 
-The business can continue strengthening engagement with its existing high-value customer base while simultaneously developing targeted campaigns and promotional strategies to increase sales among female customers and achieve a more balanced customer portfolio.
+# 💡 Step 7: 📈 Key Insights
+
+## 💰 1. The company retains **₹43.50 as profit for every ₹100 of revenue**, indicating efficient pricing and effective cost management. 
+A profit margin above 40% provides sufficient flexibility for future investments, promotional campaigns, and business expansion while maintaining healthy profitability.
 
 ---
+
+## 🍪 2. Shortbread is the Highest Revenue-Generating Cookie Brand followed by **Fortune Cookie** and **Chocolate Chip**.
+
+---
+
+## 👨 3. Male Customers Generate Higher Revenue
+The current customer base is skewed toward male buyers, suggesting that existing marketing efforts and product offerings resonate more strongly with this demographic. This also highlights an opportunity to increase sales by attracting more female customers.
+
+---
+
+## 👥 4. Middle-Aged (30-44) Customers are the Primary Revenue Contributors
+This age segment represents the company's core customer base and is likely responsible for a significant share of repeat purchases. Understanding their buying behavior can help the company strengthen customer loyalty and improve marketing effectiveness.
+
+---
+
+## 🌎 5. Revenue is Concentrated in a Few High-Performing Cities -  **San Antonio**, **San Jose**, **Philadelphia**, **Dallas**, **Los Angeles**
+These cities are the company's strongest-performing markets and demonstrate high customer demand. They represent ideal locations for future business expansion, targeted advertising, and inventory optimization.
+
+---
+
+## 💳 6. Customers Use Multiple Payment Methods Equally
+Customers are comfortable using multiple payment options, indicating that the company's payment infrastructure effectively supports consumer preferences. This reduces dependency on any one payment provider and enhances the overall purchasing experience.
+
+---
+
+## 🎯 Executive Summary
+
+The dashboard indicates that the business is financially healthy, supported by a strong **43.5% profit margin**, robust revenue generation, and diversified customer purchasing behavior. Sales are primarily driven by a small group of high-performing cookie brands, middle-aged customers, and a handful of major cities. Additionally, balanced payment method usage and demand across multiple price ranges demonstrate operational stability and a broad customer base.
+
+These findings provide a strong foundation for strategic decision-making focused on expanding market reach, strengthening customer engagement, and maximizing long-term profitability.
+
+---
+
+# 🚀 Step 8: Business Recommendations
+
+Based on the insights obtained from the dashboard, the following strategic actions are recommended to improve business performance and support sustainable growth.
+
+---
+
+### 🍪 Prioritize High-Performing Cookie Brands
+
+Increase production, inventory allocation, and promotional campaigns for **Shortbread**, **Fortune Cookie**, and **Chocolate Chip** products, as these brands generate the highest revenue and have demonstrated strong customer demand.
+
+---
+
+### 🌆 Expand Business in High-Revenue Cities
+
+Increase marketing investments, distribution capacity, and product availability in **San Antonio, San Jose, Philadelphia, Dallas, and Houston** to maximize revenue from the company's strongest-performing markets while using their success as a model for expansion into similar cities.
+
+---
+
+### 👩 Strengthen Marketing Towards Female Customers
+
+Develop targeted advertising campaigns, promotional offers, and product bundles specifically designed to increase engagement and purchases among female customers, helping create a more balanced customer base.
+
+---
+
+### 👥 Improve Customer Retention for Core Age Groups
+
+Introduce loyalty programs, personalized discounts, and seasonal promotions for middle-aged customers, who represent the company's highest revenue-generating demographic, to encourage repeat purchases and increase customer lifetime value.
+
+---
+
+### 💳 Continue Supporting Multiple Payment Options
+
+Maintain a diverse range of secure payment methods while introducing additional digital payment solutions and cashback partnerships to further improve customer convenience and reduce checkout friction.
+
+---
+
+### 💰 Optimize Product Pricing Strategy
+
+Analyze sales performance across different price ranges to identify opportunities for premium pricing on high-demand products while offering value-based bundles and promotional pricing for slower-moving items.
+
+---
+
+### 📍 Replicate Successful Regional Strategies
+
+Study the sales, inventory, and marketing practices used in top-performing cities and implement similar strategies in lower-performing regions to improve overall business performance.
+
+---
+
+### 📊 Continuously Monitor Business KPIs
+
+Track Revenue, Profit, Profit Margin, Quantity Sold, Brand Performance, Customer Segments, and Regional Sales through regularly updated dashboards to enable proactive decision-making and quickly identify emerging business trends.
+
+---
+
+### 🎯 Invest in Data-Driven Decision Making
+
+Leverage interactive dashboards and periodic sales analysis to guide inventory planning, marketing strategies, pricing decisions, and expansion initiatives, ensuring future business decisions are supported by measurable data rather than assumptions.
+
+---
+
+# 📁 Project Structure
+
+```text
+cookie-sales-performance-dashboard/
+│
+├── Cookie Sales Dataset.xlsx
+├── Cookie Sales Dataset & Dashboard - Updated.xlsm
+│
+├── 📂 Images/
+│   ├── dashboard_preview.png
+│   ├── revenue_by_brand.png
+│   ├── revenue_by_city.png
+│   ├── revenue_by_age_group.png
+│   ├── payment_method_analysis.png
+│   └── ...
+│
+├── 📄 README.md
+```
+
+---
+
+# 👤 Author
+
+**Nishant Shinde**
+**Email:** imnishant333@gmail.com
